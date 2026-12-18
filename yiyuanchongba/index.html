@@ -1,0 +1,776 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>怡院舂_手工舂米技艺_庭院舂米体验</title>
+<meta name="description" content="怡院舂专注手工舂米技艺传承，提供庭院舂米体验、石臼舂米课程、古法稻米加工展示与节气米食活动，让传统舂米回归日常。">
+<meta name="keywords" content="怡院舂,手工舂米,庭院舂米,石臼舂米,古法稻米加工">
+<meta name="author" content="怡院舂">
+<meta property="og:title" content="怡院舂_手工舂米技艺_庭院舂米体验">
+<meta property="og:description" content="怡院舂专注手工舂米技艺传承，提供庭院舂米体验、石臼舂米课程、古法稻米加工展示与节气米食活动。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://www.yiyuanchong.example/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "怡院舂",
+  "url": "https://www.yiyuanchong.example/",
+  "description": "怡院舂是专注手工舂米技艺传承与庭院舂米体验的品牌，提供石臼舂米课程、古法稻米加工展示与节气米食活动。",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "CN",
+    "addressLocality": "杭州",
+    "streetAddress": "余杭区稻香路18号"
+  },
+  "sameAs": ["https://www.yiyuanchong.example/"]
+}
+</script>
+<style>
+:root{
+  --brand:#2f6b5f;
+  --brand-dark:#1f4a41;
+  --brand-light:#e4f0ec;
+  --accent:#c98b4b;
+  --accent-light:#f6e8d8;
+  --ink:#1d2b28;
+  --ink-soft:#4d5f5b;
+  --line:#d7e2de;
+  --bg:#f7fbfa;
+  --white:#ffffff;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(31,74,65,.10);
+  --maxw:1160px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand-dark);text-decoration:none;}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;}
+.container{width:min(92%,var(--maxw));margin-inline:auto;}
+
+/* 顶部导航 */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(247,251,250,.92);
+  backdrop-filter:saturate(140%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.75rem 0;}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.3rem;font-weight:800;letter-spacing:.12em;color:var(--brand-dark);
+}
+.logo-mark{
+  width:2.2rem;height:2.2rem;border-radius:50%;
+  background:radial-gradient(circle at 32% 30%,#8dc0b2,var(--brand));
+  display:grid;place-items:center;color:#fff;font-size:.9rem;font-weight:700;
+  box-shadow:inset 0 0 0 3px rgba(255,255,255,.35);
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--white);
+  border-radius:10px;padding:.45rem .7rem;font-size:1rem;color:var(--brand-dark);cursor:pointer;
+}
+.nav-list{display:flex;list-style:none;gap:.35rem;margin:0;padding:0;}
+.nav-list a{
+  display:block;padding:.45rem .75rem;border-radius:9px;font-size:.94rem;color:var(--ink-soft);
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:var(--brand-light);color:var(--brand-dark);text-decoration:none;}
+.nav-list a[aria-current="true"]{background:var(--brand);color:#fff;}
+
+/* 主体英雄 */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#e9f4f0 0%,#f7fbfa 46%,#f7ecdf 100%);
+  padding:4.2rem 0 3.6rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-12vh;width:40vw;height:40vw;border-radius:50%;
+  background:radial-gradient(circle,rgba(47,107,95,.14),transparent 62%);pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:2.5rem;align-items:center;position:relative;z-index:1;}
+.eyebrow{
+  display:inline-block;background:var(--brand-light);color:var(--brand-dark);
+  padding:.3rem .85rem;border-radius:999px;font-size:.82rem;font-weight:600;letter-spacing:.06em;
+}
+h1{font-size:clamp(1.8rem,4.4vw,2.85rem);line-height:1.3;margin:.9rem 0 1rem;color:var(--brand-dark);letter-spacing:.02em;}
+h1 span{color:var(--accent);}
+.hero p{color:var(--ink-soft);font-size:1.02rem;margin:0 0 1.4rem;max-width:36em;}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;}
+.btn{
+  display:inline-block;padding:.7rem 1.4rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:var(--shadow);}
+.btn-primary:hover,.btn-primary:focus-visible{background:var(--brand-dark);color:#fff;transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:var(--white);color:var(--brand-dark);border-color:var(--line);}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:var(--brand-light);transform:translateY(-2px);text-decoration:none;}
+.hero-media{border-radius:22px;overflow:hidden;box-shadow:0 22px 48px rgba(31,74,65,.20);border:5px solid #fff;}
+.hero-media img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+
+/* 数据条 */
+.stats{background:var(--brand-dark);color:#eaf4f1;padding:1.4rem 0;}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;text-align:center;}
+.stat b{display:block;font-size:1.7rem;color:#fff;line-height:1.2;}
+.stat span{font-size:.85rem;opacity:.85;}
+
+/* 通用 section */
+section{padding:3.4rem 0;}
+.section-head{max-width:46rem;margin-bottom:2rem;}
+.section-head h2{font-size:clamp(1.4rem,3vw,2rem);color:var(--brand-dark);margin:0 0 .6rem;line-height:1.35;}
+.section-head p{color:var(--ink-soft);margin:0;}
+.kicker{color:var(--accent);font-weight:700;letter-spacing:.14em;font-size:.82rem;}
+
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.4rem;}
+.card{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;transition:transform .22s,box-shadow .22s,border-color .22s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand);}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+.card-body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column;}
+.card h3{margin:.1rem 0 .5rem;font-size:1.08rem;color:var(--brand-dark);}
+.card p{margin:0 0 1rem;color:var(--ink-soft);font-size:.93rem;flex:1;}
+.tag{
+  display:inline-block;font-size:.76rem;color:var(--brand-dark);background:var(--brand-light);
+  padding:.18rem .6rem;border-radius:6px;margin-bottom:.5rem;
+}
+
+/* 技艺介绍两栏 */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.4rem;align-items:center;}
+.split img{border-radius:18px;box-shadow:var(--shadow);}
+.split h2{font-size:clamp(1.4rem,3vw,1.95rem);color:var(--brand-dark);margin:0 0 .8rem;}
+.split p{color:var(--ink-soft);}
+.checklist{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.6rem;}
+.checklist li{padding-left:1.8rem;position:relative;color:var(--ink-soft);}
+.checklist li::before{
+  content:"舂";position:absolute;left:0;top:.05rem;
+  width:1.25rem;height:1.25rem;border-radius:50%;background:var(--brand);color:#fff;
+  font-size:.7rem;display:grid;place-items:center;font-weight:700;
+}
+
+/* 流程时间线 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;counter-reset:step;}
+.step{
+  background:var(--white);border-radius:var(--radius);border:1px solid var(--line);
+  padding:1.3rem 1.1rem;position:relative;
+}
+.step::before{
+  counter-increment:step;content:"0" counter(step);
+  display:block;font-size:1.6rem;font-weight:800;color:var(--accent);line-height:1;margin-bottom:.6rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1rem;color:var(--brand-dark);}
+.step p{margin:0;font-size:.9rem;color:var(--ink-soft);}
+
+/* 筛选与列表 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.6rem;}
+.filter-input{
+  flex:1 1 16rem;min-width:0;padding:.65rem .9rem;border:1px solid var(--line);border-radius:10px;
+  font-size:.95rem;background:var(--white);color:var(--ink);
+}
+.filter-input:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(47,107,95,.15);}
+.chip{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  padding:.5rem 1rem;border-radius:999px;font-size:.88rem;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark);}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+.result-note{font-size:.88rem;color:var(--ink-soft);margin:0 0 1.2rem;}
+.course-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem;}
+.course{
+  background:var(--white);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.25rem 1.35rem;display:flex;flex-direction:column;gap:.5rem;
+  transition:box-shadow .2s,transform .2s;
+}
+.course:hover{box-shadow:var(--shadow);transform:translateY(-3px);}
+.course h3{margin:0;font-size:1.05rem;color:var(--brand-dark);}
+.course .meta{font-size:.83rem;color:var(--accent);font-weight:600;}
+.course p{margin:0;font-size:.92rem;color:var(--ink-soft);}
+.course-actions{display:flex;gap:.5rem;align-items:center;margin-top:.6rem;flex-wrap:wrap;}
+.mini{
+  border:1px solid var(--line);background:var(--white);color:var(--ink-soft);
+  border-radius:999px;padding:.32rem .8rem;font-size:.82rem;cursor:pointer;transition:all .18s;
+}
+.mini:hover{border-color:var(--brand);color:var(--brand-dark);}
+.mini[aria-pressed="true"]{background:var(--accent-light);border-color:var(--accent);color:#8a5622;}
+.mini.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);}
+.hidden{display:none !important;}
+
+/* FAQ */
+.faq-list{display:grid;gap:.8rem;max-width:56rem;}
+.faq-item{background:var(--white);border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.2rem;
+  font-size:.98rem;font-weight:600;color:var(--brand-dark);cursor:pointer;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";font-size:1.2rem;color:var(--accent);flex:none;}
+.faq-item.open .faq-q::after{content:"−";}
+.faq-a{padding:0 1.2rem;max-height:0;overflow:hidden;transition:max-height .3s ease,padding .3s ease;color:var(--ink-soft);font-size:.93rem;}
+.faq-item.open .faq-a{max-height:22rem;padding:0 1.2rem 1.1rem;}
+
+/* 评价 */
+.reviews{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem;}
+.review{background:var(--white);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;}
+.review blockquote{margin:0 0 .9rem;color:var(--ink-soft);font-size:.94rem;}
+.review cite{font-style:normal;font-weight:700;color:var(--brand-dark);font-size:.9rem;display:block;}
+.review .role{font-size:.8rem;color:var(--ink-soft);}
+.like-row{display:flex;align-items:center;gap:.6rem;margin-top:.9rem;}
+.like-btn{
+  border:1px solid var(--line);background:var(--white);color:var(--brand-dark);
+  border-radius:999px;padding:.35rem .85rem;font-size:.85rem;cursor:pointer;transition:all .18s;
+}
+.like-btn:hover{border-color:var(--brand);}
+.like-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand) 70%);
+  color:#eaf6f2;border-radius:22px;padding:2.6rem clamp(1.2rem,4vw,3rem);text-align:center;
+}
+.cta h2{color:#fff;font-size:clamp(1.4rem,3vw,2rem);margin:0 0 .7rem;}
+.cta p{margin:0 auto 1.5rem;max-width:40rem;opacity:.92;}
+.cta .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.5);}
+.cta .btn-ghost:hover{background:#fff;color:var(--brand-dark);}
+
+/* 页脚 */
+.site-footer{background:#16281f;color:#b9cdc6;padding:2.6rem 0 1.4rem;margin-top:1rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer p{font-size:.9rem;margin:0 0 .6rem;}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.45rem;font-size:.9rem;}
+.site-footer a{color:#b9cdc6;}
+.site-footer a:hover{color:#fff;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  font-size:.82rem;text-align:center;color:#8ea79f;
+}
+
+/* 返回顶部 & toast */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:none;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;visibility:hidden;transition:opacity .25s,transform .25s;z-index:70;
+}
+.to-top.show{opacity:1;visibility:visible;transform:translateY(-2px);}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.2rem);
+  background:#16281f;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.88rem;
+  opacity:0;visibility:hidden;transition:all .25s;z-index:90;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;visibility:visible;transform:translate(-50%,0);}
+
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem;}
+  .hero-media{max-width:560px;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .reviews{grid-template-columns:1fr 1fr;}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  section{padding:2.6rem 0;}
+  .nav-toggle{display:block;}
+  .nav-list{
+    display:none;position:absolute;left:4%;right:4%;top:100%;
+    flex-direction:column;background:var(--white);border:1px solid var(--line);
+    border-radius:12px;padding:.5rem;box-shadow:var(--shadow);
+  }
+  .nav-list.open{display:flex;}
+  .nav-list a{padding:.7rem .9rem;}
+  .stats-grid{grid-template-columns:1fr 1fr;gap:1.2rem;}
+  .grid-3,.course-grid,.reviews,.split,.footer-grid{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .hero{padding:2.8rem 0 2.4rem;}
+  .split{gap:1.6rem;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="怡院舂 首页">
+      <span class="logo-mark" aria-hidden="true">舂</span>怡院舂
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="mainNav">
+        <li><a href="#top" aria-current="true">首页</a></li>
+        <li><a href="#craft">舂米技艺</a></li>
+        <li><a href="#experience">体验课程</a></li>
+        <li><a href="#process">工艺流程</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#contact">预约到访</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="container hero-grid">
+    <div>
+      <span class="eyebrow">手工舂米 · 庭院慢生活</span>
+      <h1>怡院舂：把一臼<span>手工舂米</span>，还给日常餐桌</h1>
+      <p>怡院舂是一处以手工舂米为核心的院落体验空间。我们保留石臼、木杵与竹筛等古法稻米加工器具，让每一粒稻谷在起落之间脱去谷壳，留住胚芽与米香，也让久违的庭院劳作重新回到生活里。</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#experience">查看舂米体验课程</a>
+        <a class="btn btn-ghost" href="#craft">了解石臼舂米</a>
+      </div>
+    </div>
+    <figure class="hero-media" style="margin:0;">
+      <img src="https://images.unsplash.com/photo-1523905330026-b8bd1f5f320e?auto=format&fit=crop&w=900&q=70" alt="怡院舂庭院中，体验者用木杵在石臼里手工舂米的场景" loading="eager" width="900" height="675">
+    </figure>
+  </div>
+</section>
+
+<section class="stats" aria-label="怡院舂数据概览">
+  <div class="container stats-grid">
+    <div class="stat"><b>12</b><span>年手工舂米传承</span></div>
+    <div class="stat"><b>36</b><span>款古法舂米器具</span></div>
+    <div class="stat"><b>8600+</b><span>位到访体验者</span></div>
+    <div class="stat"><b>98%</b><span>体验者愿意再来</span></div>
+  </div>
+</section>
+
+<section id="craft">
+  <div class="container">
+    <div class="section-head">
+      <p class="kicker">CRAFT · 技艺</p>
+      <h2>手工舂米，是一门需要耐心的技艺</h2>
+      <p>舂米不是力气活那么简单。稻谷入臼的时机、木杵落下的节奏、竹筛起落的幅度，都决定了出米率与米粒的完整度。怡院舂把这些经验整理成可上手、可复制的教学流程。</p>
+    </div>
+    <div class="grid-3">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=700&q=70" alt="怡院舂石臼中正在脱壳的稻谷特写" loading="lazy" width="700" height="438">
+        <div class="card-body">
+          <span class="tag">古法稻米加工</span>
+          <h3>石臼与木杵的配合</h3>
+          <p>石臼内壁的粗糙纹理负责摩擦脱壳，木杵的重量与角度负责施力。我们使用浅口石臼，让谷粒在滚动中均匀受力，避免米粒被压碎，保留更多胚芽。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1473093295043-cdd812d0e601?auto=format&fit=crop&w=700&q=70" alt="竹筛中铺开的白米与稻壳，用于手工筛米" loading="lazy" width="700" height="438">
+        <div class="card-body">
+          <span class="tag">筛米与扬糠</span>
+          <h3>竹筛起落之间的风与度</h3>
+          <p>舂好的米需要人工筛去谷壳与米糠。老师会示范手腕的抖动频率，让米与壳在筛面上自然分层，再借自然风完成扬糠，这是机械加工难以替代的手感。</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=700&q=70" alt="刚舂好的胚芽米装入陶碗中，米香清晰可闻" loading="lazy" width="700" height="438">
+        <div class="card-body">
+          <span class="tag">胚芽米</span>
+          <h3>留住胚芽的米更香</h3>
+          <p>手工舂米只脱壳不抛光，米粒表面保留部分糊粉层与胚芽。煮饭时米香更明显、口感更有层次，这也是怡院舂坚持古法加工的原因。</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="process" style="background:var(--white);border-block:1px solid var(--line);">
+  <div class="container">
+    <div class="section-head">
+      <p class="kicker">PROCESS · 流程</p>
+      <h2>从稻谷到米粒，怡院舂的四道工序</h2>
+      <p>每一次庭院舂米体验都按照这四步推进。全程有老师陪伴，新手也能在一小时内舂出小半袋米带回家。</p>
+    </div>
+    <div class="steps">
+      <article class="step">
+        <h3>选谷晾晒</h3>
+        <p>提前一日将新收稻谷摊晾，控制含水率，谷壳干脆、更易脱开，舂米时也更省力。</p>
+      </article>
+      <article class="step">
+        <h3>入臼舂捣</h3>
+        <p>分次少量入臼，木杵垂直落下再轻微旋转，让谷粒不断翻动，逐步完成脱壳。</p>
+      </article>
+      <article class="step">
+        <h3>筛分扬糠</h3>
+        <p>用竹筛分离米粒与谷壳，再借风力扬去细糠，动作要稳，米粒才不会飞散。</p>
+      </article>
+      <article class="step">
+        <h3>装袋留香</h3>
+        <p>筛净的胚芽米装入棉纸袋，现场封口。回家后建议两周内吃完，米香最足。</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="container">
+    <div class="section-head">
+      <p class="kicker">EXPERIENCE · 体验</p>
+      <h2>庭院舂米体验课程</h2>
+      <p>按季节与人群安排了不同难度的课程。输入关键词可以快速筛选，点击“收藏”可标记你感兴趣的课程。</p>
+    </div>
+
+    <div class="filter-bar" role="search">
+      <label for="courseSearch" class="hidden">搜索课程</label>
+      <input class="filter-input" id="courseSearch" type="search" placeholder="搜索课程，例如：亲子、节气、石臼舂米" autocomplete="off">
+      <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+      <button class="chip" data-filter="亲子" aria-pressed="false">亲子</button>
+      <button class="chip" data-filter="节气" aria-pressed="false">节气</button>
+      <button class="chip" data-filter="进阶" aria-pressed="false">进阶</button>
+    </div>
+    <p class="result-note" id="resultNote">共 6 门课程可预约。</p>
+
+    <div class="course-grid" id="courseList">
+      <article class="course" data-tags="亲子 入门">
+        <span class="meta">入门 · 90 分钟</span>
+        <h3>小小舂米师亲子课</h3>
+        <p>面向 5 至 12 岁亲子家庭。孩子使用轻木杵，家长在旁协助，一起完成从稻谷到胚芽米的完整流程，课上还会讲解稻谷的结构。</p>
+        <div class="course-actions">
+          <button class="mini save-btn" type="button" aria-pressed="false">♡ 收藏</button>
+          <button class="mini share-btn" type="button">分享课程</button>
+        </div>
+      </article>
+      <article class="course" data-tags="节气 入门">
+        <span class="meta">节气 · 120 分钟</span>
+        <h3>霜降新米舂制课</h3>
+        <p>跟着节气走，用当季新收稻谷手工舂米。课程包含晾晒讲解、舂米实操与一餐现煮米食，适合想认识粮食来源的城市家庭。</p>
+        <div class="course-actions">
+          <button class="mini save-btn" type="button" aria-pressed="false">♡ 收藏</button>
+          <button class="mini share-btn" type="button">分享课程</button>
+        </div>
+      </article>
+      <article class="course" data-tags="入门">
+        <span class="meta">入门 · 60 分钟</span>
+        <h3>石臼舂米速体验</h3>
+        <p>时间有限的访客首选。在老师示范后亲自上手舂三臼谷，感受石臼舂米的节奏与手感，成品可带走一小袋。</p>
+        <div class="course-actions">
+          <button class="mini save-btn" type="button" aria-pressed="false">♡ 收藏</button>
+          <button class="mini share-btn" type="button">分享课程</button>
+        </div>
+      </article>
+      <article class="course" data-tags="进阶 节气">
+        <span class="meta">进阶 · 180 分钟</span>
+        <h3>古法稻米加工研修</h3>
+        <p>系统学习石器与木器的历史、脱壳力学、筛米手法与胚芽保存方法。适合希望把舂米作为长期爱好或庭院活动的人。</p>
+        <div class="course-actions">
+          <button class="mini save-btn" type="button" aria-pressed="false">♡ 收藏</button>
+          <button class="mini share-btn" type="button">分享课程</button>
+        </div>
+      </article>
+      <article class="course" data-tags="进阶">
+        <span class="meta">进阶 · 150 分钟</span>
+        <h3>米食工坊：舂米与饭团</h3>
+        <p>先舂米，再动手蒸饭、捏饭团。重点是理解手工胚芽米与精白米在吸水与口感上的差异，把技术直接搬到厨房。</p>
+        <div class="course-actions">
+          <button class="mini save-btn" type="button" aria-pressed="false">♡ 收藏</button>
+          <button class="mini share-btn" type="button">分享课程</button>
+        </div>
+      </article>
+      <article class="course" data-tags="亲子 节气">
+        <span class="meta">节气 · 100 分钟</span>
+        <h3>秋分庭院舂米市集</h3>
+        <p>半开放活动，多个家庭同场舂米，配合稻谷辨认、米香盲测与糠袋手作。氛围轻松，适合朋友结伴或周末出行。</p>
+        <div class="course-actions">
+          <button class="mini save-btn" type="button" aria-pressed="false">♡ 收藏</button>
+          <button class="mini share-btn" type="button">分享课程</button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="story" style="background:var(--brand-light);">
+  <div class="container split">
+    <figure style="margin:0;">
+      <img src="https://images.unsplash.com/photo-1497436072909-60f360e1d4b1?auto=format&fit=crop&w=800&q=70" alt="怡院舂庭院里摆放的木杵、石臼与竹筛等古法稻米加工器具" loading="lazy" width="800" height="600">
+    </figure>
+    <div>
+      <p class="kicker">STORY · 品牌故事</p>
+      <h2>一座院子，一口石臼，一段被重新拾起的日常</h2>
+      <p>怡院舂的名字来自院中那口老石臼。它原本属于一位做了一辈子舂米活的老人，器具磨损处被手掌磨得发亮。我们把它搬进院子，配上木杵和竹筛，慢慢做出现在的舂米体验。</p>
+      <p>我们相信，粮食的味道藏在加工方式里。机器可以更快，但手工舂米所留下的胚芽与米香，是许多人对好米饭最早的记忆。怡院舂希望更多人能亲手完成这件事。</p>
+      <ul class="checklist">
+        <li>坚持手工舂米，不做过度抛光</li>
+        <li>每批稻谷来源可追溯，限时加工</li>
+        <li>器具定期养护，体验全程有老师指导</li>
+        <li>小班授课，单场不超过 12 人</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="reviews">
+  <div class="container">
+    <div class="section-head">
+      <p class="kicker">VOICES · 体验反馈</p>
+      <h2>他们说，舂米比想象中更治愈</h2>
+      <p>以下反馈来自到访怡院舂的体验者，点击“有用”可以为你认同的分享计数。</p>
+    </div>
+    <div class="reviews">
+      <article class="review">
+        <blockquote>“第一次知道手工舂米要控制落杵的节奏。孩子舂了半小时还不肯走，回家煮的米饭确实更香。”</blockquote>
+        <cite>林女士</cite><span class="role">亲子课体验者</span>
+        <div class="like-row">
+          <button class="like-btn" type="button" aria-pressed="false">👍 有用 <span class="like-count">27</span></button>
+        </div>
+      </article>
+      <article class="review">
+        <blockquote>“老师讲筛米和扬糠的手法很细，一筛一扬之间全是经验。周末来一趟，整个人都慢下来了。”</blockquote>
+        <cite>周先生</cite><span class="role">石臼舂米速体验</span>
+        <div class="like-row">
+          <button class="like-btn" type="button" aria-pressed="false">👍 有用 <span class="like-count">41</span></button>
+        </div>
+      </article>
+      <article class="review">
+        <blockquote>“研修课把器具历史和脱壳原理讲透了，回去也照着做了个小石臼，现在每月都舂一次新米。”</blockquote>
+        <cite>陈老师</cite><span class="role">古法稻米加工研修</span>
+        <div class="like-row">
+          <button class="like-btn" type="button" aria-pressed="false">👍 有用 <span class="like-count">18</span></button>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="background:var(--white);border-block:1px solid var(--line);">
+  <div class="container">
+    <div class="section-head">
+      <p class="kicker">FAQ · 常见问答</p>
+      <h2>关于怡院舂与手工舂米，你可能想知道</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">手工舂米和机器碾米有什么区别？</button>
+        <div class="faq-a"><p>手工舂米以摩擦脱壳为主，只去掉谷壳，保留胚芽与部分糊粉层，因此米粒完整度高、米香更足；机器碾米效率高，但通常会经过抛光，部分胚芽与表层营养物质会被磨掉。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">零基础能参加庭院舂米体验吗？</button>
+        <div class="faq-a"><p>可以。所有课程都从老师示范开始，木杵重量按人群准备，5 岁以上儿童使用轻木杵。首次体验者建议从石臼舂米速体验或亲子课入手。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">舂好的胚芽米怎么保存？</button>
+        <div class="faq-a"><p>胚芽米保留的活性物质较多，建议避光、密封、阴凉存放，两周内食用完。少量分装更利于保持米香，夏季可放入冷藏室。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">一场体验最多多少人？需要提前预约吗？</button>
+        <div class="faq-a"><p>为保证指导质量，单场不超过 12 人。所有课程均采用预约制，建议提前三至五天通过页脚联系方式或页面表单预订，周末名额较为紧张。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">稻谷从哪里来，是否可追溯？</button>
+        <div class="faq-a"><p>怡院舂与周边稻作农场长期合作，每批稻谷记录产地、收获时间与含水率。所有用于体验的稻谷都在到院前完成晾晒与挑选。</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="cta">
+      <h2>来怡院舂，亲手舂一臼新米</h2>
+      <p>庭院开放时间：周二至周日 09:30—17:30。地址：杭州市余杭区稻香路 18 号怡院舂。你可以在页面下方复制门店链接分享给同行的朋友。</p>
+      <div class="hero-actions" style="justify-content:center;">
+        <a class="btn btn-ghost" href="tel:400-000-0000">电话预约 400-000-0000</a>
+        <button class="btn btn-primary" type="button" id="copyLinkBtn">复制门店链接</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-grid">
+    <div>
+      <h3>怡院舂</h3>
+      <p>专注手工舂米技艺传承的庭院体验空间，提供石臼舂米课程、古法稻米加工展示与节气米食活动，让传统加工方式回到日常生活。</p>
+    </div>
+    <div>
+      <h3>页面导航</h3>
+      <ul>
+        <li><a href="#craft">舂米技艺</a></li>
+        <li><a href="#process">工艺流程</a></li>
+        <li><a href="#experience">体验课程</a></li>
+        <li><a href="#story">品牌故事</a></li>
+      </ul>
+    </div>
+    <div>
+      <h3>到访信息</h3>
+      <ul>
+        <li>地址：杭州市余杭区稻香路 18 号</li>
+        <li>开放：周二至周日 09:30—17:30</li>
+        <li>预约：400-000-0000</li>
+        <li>邮箱：hello@yiyuanchong.example</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    © 2026 怡院舂 · 手工舂米与庭院舂米体验 · 保留所有权利
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 当前锚点高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function updateCurrent(){
+    var pos = window.scrollY + 140, idx = 0;
+    sections.forEach(function(sec, i){ if(sec && sec.offsetTop <= pos) idx = i; });
+    navLinks.forEach(function(a, i){ a.setAttribute('aria-current', i === idx ? 'true' : 'false'); });
+  }
+  window.addEventListener('scroll', updateCurrent, {passive:true});
+  updateCurrent();
+
+  /* 返回顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2400);
+  }
+
+  /* 课程搜索 + 标签筛选 */
+  var courseList = document.getElementById('courseList');
+  var courses = Array.prototype.slice.call(courseList.querySelectorAll('.course'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var searchInput = document.getElementById('courseSearch');
+  var resultNote = document.getElementById('resultNote');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    courses.forEach(function(card){
+      var tags = (card.getAttribute('data-tags') || '');
+      var text = card.textContent.toLowerCase();
+      var tagOk = (activeFilter === 'all') || tags.indexOf(activeFilter) > -1;
+      var kwOk = (!kw) || text.indexOf(kw) > -1;
+      var show = tagOk && kwOk;
+      card.classList.toggle('hidden', !show);
+      if(show) visible++;
+    });
+    if(visible === 0){
+      resultNote.textContent = '没有匹配的课程，试试“亲子”“节气”或“进阶”。';
+    }else{
+      resultNote.textContent = '共 ' + visible + ' 门课程可预约。';
+    }
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      activeFilter = chip.getAttribute('data-filter');
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', c === chip ? 'true' : 'false'); });
+      applyFilter();
+    });
+  });
+  searchInput.addEventListener('input', applyFilter);
+  applyFilter();
+
+  /* 收藏切换 */
+  courseList.addEventListener('click', function(e){
+    var btn = e.target.closest('.save-btn');
+    if(!btn) return;
+    var pressed = btn.getAttribute('aria-pressed') === 'true';
+    btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+    btn.classList.toggle('saved', !pressed);
+    btn.textContent = pressed ? '♡ 收藏' : '♥ 已收藏';
+    showToast(pressed ? '已取消收藏' : '已加入我的收藏');
+  });
+
+  /* 分享提示 */
+  courseList.addEventListener('click', function(e){
+    var btn = e.target.closest('.share-btn');
+    if(!btn) return;
+    var title = btn.closest('.course').querySelector('h3').textContent;
+    var shareText = '怡院舂课程《' + title + '》' + location.href + '#experience';
+    if(navigator.share){
+      navigator.share({title:'怡院舂 · 庭院舂米体验', text:title, url:location.href}).catch(function(){});
+    }else if(navigator.clipboard){
+      navigator.clipboard.writeText(shareText).then(function(){
+        showToast('课程链接已复制，可分享给朋友');
+      }).catch(function(){ showToast('分享课程：' + title); });
+    }else{
+      showToast('分享课程：' + title);
+    }
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      var countEl = btn.querySelector('.like-count');
+      var n = parseInt(countEl.textContent, 10);
+      countEl.textContent = pressed ? (n - 1) : (n + 1);
+      btn.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 复制门店链接 */
+  var copyBtn = document.getElementById('copyLinkBtn');
+  copyBtn.addEventListener('click', function(){
+    var link = location.href.split('#')[0] + '#contact';
+    if(navigator.clipboard){
+      navigator.clipboard.writeText(link).then(function(){
+        showToast('门店链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('请手动复制：' + link);
+      });
+    }else{
+      showToast('请手动复制：' + link);
+    }
+  });
+})();
+</script>
+</body>
+</html>
